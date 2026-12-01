@@ -2,26 +2,25 @@
   "schemaVersion": 1,
   "product": "VNKitStudio",
   "channel": "stable",
-  "version": "0.9.27",
-  "publishedAt": "2026-11-26T05:16:41.452Z",
+  "version": "0.9.28",
+  "publishedAt": "2026-12-01T11:37:57.135Z",
   "mandatory": false,
   "notes": [
-    "작품이나 개별 장면에 직접 넣은 글꼴 때문에 클라우드 게시가 실패하는 문제를 수정했습니다. 장면에서 기본 글꼴로 되돌린 뒤에는 사용하지 않는 글꼴을 게시 파일에서 제외했습니다.",
-    "MP4·WebM 배경 영상이 들어간 작품을 게시할 수 있도록 게시 서버의 영상 처리를 수정했습니다.",
-    "예전 프로젝트에 포함된 샘플 사진과 장식 때문에 게시가 막히는 문제를 수정했습니다. BMP 사진은 게시할 때 PNG로 변환하며 프로젝트의 원본 사진은 유지했습니다.",
-    "게시 서버가 파일을 거절하면 해당 파일의 종류를 오류 메시지에 표시하도록 개선했습니다.",
-    "게시가 실패했던 작품은 업데이트 후 기존 프로젝트를 열고 ‘게시글 코드 만들기’를 다시 눌러 주세요."
+    "간편·고급 편집에서 선택지 뒤에 대사를 추가하고 기존 다음 장면으로 이어지도록 수정했습니다.",
+    "기존 결과 이벤트를 대사로 바꾸고 끊긴 다음 장면을 다시 연결할 수 있도록 했습니다.",
+    "사진 선택 영역의 너비와 높이를 1%부터 입력할 수 있도록 수정했습니다.",
+    "사진 속 선택의 상단 안내와 하단 목록 버튼을 각각 숨기는 설정을 추가했습니다."
   ],
-  "releasePage": "https://github.com/top030400-coder/vnkit-studio/releases/tag/v0.9.27",
+  "releasePage": "https://github.com/top030400-coder/vnkit-studio/releases/tag/v0.9.28",
   "artifact": {
     "variant": "distribution",
     "platform": "win32",
     "arch": "x64",
     "kind": "portable",
-    "file": "VNKit-Studio-Distribution-0.9.27-x64.exe",
-    "url": "https://github.com/top030400-coder/vnkit-studio/releases/download/v0.9.27/VNKit-Studio-Distribution-0.9.27-x64.exe",
-    "size": 156141674,
-    "sha256": "bfca61c87ed5f0bcaecaaa07013f9b7ae178d7c7b43d9fba8ebe17facddc0fa5"
+    "file": "VNKit-Studio-Distribution-0.9.28-x64.exe",
+    "url": "https://github.com/top030400-coder/vnkit-studio/releases/download/v0.9.28/VNKit-Studio-Distribution-0.9.28-x64.exe",
+    "size": 156143328,
+    "sha256": "08bd9675e2ad53df32598e93e68eabd050f36e1db29dab5d585eee446b5b38d5"
   },
-  "signature": "DJviInnKN4AxsF7q7rBxTIlxyfPf2lBhB5FLu4QHGmEydgCFuDpVxREvfYBtubhL19QuO7Ibj4UZUDJG4YmyAg=="
+  "signature": "Aucaql2rks0fkHeGmUneqDurioAOepi55fRrXQiCwQSBZYb5AXqvwgtpWyppp331mzNbdNK0hv7lQgr8ApONDA=="
 }
