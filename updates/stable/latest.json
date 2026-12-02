@@ -2,25 +2,24 @@
   "schemaVersion": 1,
   "product": "VNKitStudio",
   "channel": "stable",
-  "version": "0.9.28",
-  "publishedAt": "2026-12-01T11:37:57.135Z",
+  "version": "0.9.29",
+  "publishedAt": "2026-12-02T09:42:13.575Z",
   "mandatory": false,
   "notes": [
-    "간편·고급 편집에서 선택지 뒤에 대사를 추가하고 기존 다음 장면으로 이어지도록 수정했습니다.",
-    "기존 결과 이벤트를 대사로 바꾸고 끊긴 다음 장면을 다시 연결할 수 있도록 했습니다.",
-    "사진 선택 영역의 너비와 높이를 1%부터 입력할 수 있도록 수정했습니다.",
-    "사진 속 선택의 상단 안내와 하단 목록 버튼을 각각 숨기는 설정을 추가했습니다."
+    "기존 작품에서 사진 선택 결과의 다음 장면이 끊긴 경우, 원래 연결을 확인할 수 있으면 자동 복구하도록 수정했습니다.",
+    "사진 선택 결과에 대사나 사진을 추가한 뒤 새 엔딩이 생기던 문제를 수정했습니다.",
+    "간편 편집에서 사진 선택 결과의 다음 장면을 직접 변경하고 게시 전 검사로 끊긴 선택을 찾을 수 있도록 개선했습니다."
   ],
-  "releasePage": "https://github.com/top030400-coder/vnkit-studio/releases/tag/v0.9.28",
+  "releasePage": "https://github.com/top030400-coder/vnkit-studio/releases/tag/v0.9.29",
   "artifact": {
     "variant": "distribution",
     "platform": "win32",
     "arch": "x64",
     "kind": "portable",
-    "file": "VNKit-Studio-Distribution-0.9.28-x64.exe",
-    "url": "https://github.com/top030400-coder/vnkit-studio/releases/download/v0.9.28/VNKit-Studio-Distribution-0.9.28-x64.exe",
-    "size": 156143328,
-    "sha256": "08bd9675e2ad53df32598e93e68eabd050f36e1db29dab5d585eee446b5b38d5"
+    "file": "VNKit-Studio-Distribution-0.9.29-x64.exe",
+    "url": "https://github.com/top030400-coder/vnkit-studio/releases/download/v0.9.29/VNKit-Studio-Distribution-0.9.29-x64.exe",
+    "size": 156146579,
+    "sha256": "225566d1c16c6507e573b5109c07676fa8b8d5b08477ac66b3621a7329f5ea0d"
   },
-  "signature": "Aucaql2rks0fkHeGmUneqDurioAOepi55fRrXQiCwQSBZYb5AXqvwgtpWyppp331mzNbdNK0hv7lQgr8ApONDA=="
+  "signature": "5s2vVx7Z5xQ+yi5sNC9inkspK/PAoTiWzHd8bPH87s/8B7eEyMq0GVSmvvoKXrSBVkALDxS+qV7kmpMLuh8FBw=="
 }
