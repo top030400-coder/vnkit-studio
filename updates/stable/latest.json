@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "product": "VNKitStudio",
   "channel": "stable",
-  "version": "0.9.29",
-  "publishedAt": "2026-12-02T09:42:13.575Z",
+  "version": "0.9.30",
+  "publishedAt": "2026-12-02T17:26:22.627Z",
   "mandatory": false,
   "notes": [
-    "기존 작품에서 사진 선택 결과의 다음 장면이 끊긴 경우, 원래 연결을 확인할 수 있으면 자동 복구하도록 수정했습니다.",
-    "사진 선택 결과에 대사나 사진을 추가한 뒤 새 엔딩이 생기던 문제를 수정했습니다.",
-    "간편 편집에서 사진 선택 결과의 다음 장면을 직접 변경하고 게시 전 검사로 끊긴 선택을 찾을 수 있도록 개선했습니다."
+    "사진 선택이 여러 번 나오는 작품에서 원래 합류 지점을 확인할 수 있는 결과 대사의 다음 연결을 복구하도록 수정했습니다.",
+    "간편 제작을 완성할 때 연결이 비어 있는 사진 선택 결과 카드를 바로 열고 카드 번호와 이름을 표시하도록 개선했습니다.",
+    "다음 장면을 지정한 직후 연결을 다시 검사해 이전 오류 안내가 계속 남던 문제를 수정했습니다."
   ],
-  "releasePage": "https://github.com/top030400-coder/vnkit-studio/releases/tag/v0.9.29",
+  "releasePage": "https://github.com/top030400-coder/vnkit-studio/releases/tag/v0.9.30",
   "artifact": {
     "variant": "distribution",
     "platform": "win32",
     "arch": "x64",
     "kind": "portable",
-    "file": "VNKit-Studio-Distribution-0.9.29-x64.exe",
-    "url": "https://github.com/top030400-coder/vnkit-studio/releases/download/v0.9.29/VNKit-Studio-Distribution-0.9.29-x64.exe",
-    "size": 156146579,
-    "sha256": "225566d1c16c6507e573b5109c07676fa8b8d5b08477ac66b3621a7329f5ea0d"
+    "file": "VNKit-Studio-Distribution-0.9.30-x64.exe",
+    "url": "https://github.com/top030400-coder/vnkit-studio/releases/download/v0.9.30/VNKit-Studio-Distribution-0.9.30-x64.exe",
+    "size": 156144047,
+    "sha256": "bec15529ed727227d578249960ff5cab39c9462cce6073647e7af2c5ee883ad7"
   },
-  "signature": "5s2vVx7Z5xQ+yi5sNC9inkspK/PAoTiWzHd8bPH87s/8B7eEyMq0GVSmvvoKXrSBVkALDxS+qV7kmpMLuh8FBw=="
+  "signature": "kc34rhVoipUuLmaG4gt3MWyaoP9cGfF89oRnLbEisyFiFQEbXJDJwriRMYG6lht88549NIxSHs8yLIeb1m/OAg=="
 }
