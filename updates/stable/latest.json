@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "product": "VNKitStudio",
   "channel": "stable",
-  "version": "0.9.30",
-  "publishedAt": "2026-12-02T17:26:22.627Z",
+  "version": "0.9.31",
+  "publishedAt": "2026-12-03T08:41:21.730Z",
   "mandatory": false,
   "notes": [
-    "사진 선택이 여러 번 나오는 작품에서 원래 합류 지점을 확인할 수 있는 결과 대사의 다음 연결을 복구하도록 수정했습니다.",
-    "간편 제작을 완성할 때 연결이 비어 있는 사진 선택 결과 카드를 바로 열고 카드 번호와 이름을 표시하도록 개선했습니다.",
-    "다음 장면을 지정한 직후 연결을 다시 검사해 이전 오류 안내가 계속 남던 문제를 수정했습니다."
+    "기준 장면의 말풍선과 이름표 위치를 기존·새 대사 장면에 함께 적용하는 위치 연동 기능을 추가했습니다.",
+    "간편 제작과 고급 편집에서 연동을 켜거나 끌 수 있도록 했습니다. 끄면 각 장면의 개별 위치로 돌아갑니다.",
+    "프로젝트를 저장한 뒤 다시 열거나 게시용 위젯에서 재생할 때도 연동한 위치가 유지되도록 했습니다."
   ],
-  "releasePage": "https://github.com/top030400-coder/vnkit-studio/releases/tag/v0.9.30",
+  "releasePage": "https://github.com/top030400-coder/vnkit-studio/releases/tag/v0.9.31",
   "artifact": {
     "variant": "distribution",
     "platform": "win32",
     "arch": "x64",
     "kind": "portable",
-    "file": "VNKit-Studio-Distribution-0.9.30-x64.exe",
-    "url": "https://github.com/top030400-coder/vnkit-studio/releases/download/v0.9.30/VNKit-Studio-Distribution-0.9.30-x64.exe",
-    "size": 156144047,
-    "sha256": "bec15529ed727227d578249960ff5cab39c9462cce6073647e7af2c5ee883ad7"
+    "file": "VNKit-Studio-Distribution-0.9.31-x64.exe",
+    "url": "https://github.com/top030400-coder/vnkit-studio/releases/download/v0.9.31/VNKit-Studio-Distribution-0.9.31-x64.exe",
+    "size": 156147487,
+    "sha256": "2753be32e81e5d538d007e22f12af0c6b454fbdb2d7da0c6966b0aa26b981f0f"
   },
-  "signature": "kc34rhVoipUuLmaG4gt3MWyaoP9cGfF89oRnLbEisyFiFQEbXJDJwriRMYG6lht88549NIxSHs8yLIeb1m/OAg=="
+  "signature": "PI4ZxLRm19VrpcvEzmwXKANHSRhWdOxpmZZHlQJLo25ktCICtBKtglSsTseEPhJ030hnYW/6xACCSNkt3bAHDA=="
 }
